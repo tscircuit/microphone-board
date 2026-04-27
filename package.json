@@ -1,0 +1,26 @@
+{
+  "name": "@tsci/imrishabh18.microphone-board",
+  "version": "1.0.0",
+  "description": "Microphone test board built with tscircuit",
+  "main": "index.tsx",
+  "keywords": [
+    "tscircuit",
+    "microphone",
+    "test-board",
+    "pcb"
+  ],
+  "scripts": {
+    "dev": "tsci dev",
+    "build": "tsci build",
+    "snapshot": "tsci snapshot index.tsx",
+    "snapshot:update": "tsci snapshot index.tsx --update",
+    "start": "tsci dev",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "tscircuit": "^0.0.1668",
+    "typescript": "^5.0.0"
+  },
+  "author": "imrishabh18"
+}

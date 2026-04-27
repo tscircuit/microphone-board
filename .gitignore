@@ -1,0 +1,7 @@
+.tscircuit/**/*
+__snapshots__/**/*
+Gerber-for-main*/*
+
+dist/*
+
+node_modules/*
