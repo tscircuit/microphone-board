@@ -1,4 +1,4 @@
-# Tomas Mic
+# Microphone
 
 A tscircuit microphone test board for quickly evaluating electret capsules,
 analog microphone modules, and digital MEMS microphone breakouts from a single
